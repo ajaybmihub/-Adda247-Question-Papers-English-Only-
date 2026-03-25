@@ -1,0 +1,7 @@
+downloads/
+__pycache__/
+.env
+.DS_Store
+*.pyc
+venv/
+.venv/
